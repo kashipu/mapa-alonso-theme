@@ -1,0 +1,86 @@
+# ========================================
+# DOCKERIGNORE - WordPress FSE Project
+# Archivos a excluir del contexto de build
+# ========================================
+
+# ========================================
+# ARCHIVOS DE AMBIENTE LOCAL
+# ========================================
+.env.local
+.env
+
+# ========================================
+# GIT
+# ========================================
+.git
+.gitignore
+.gitattributes
+
+# ========================================
+# NODE_MODULES
+# (Se instalarán durante el build)
+# ========================================
+node_modules/
+wp-content/themes/fse-theme/node_modules/
+
+# ========================================
+# ARCHIVOS DE BUILD LOCALES
+# (Se regenerarán durante el build)
+# ========================================
+wp-content/themes/fse-theme/build/
+
+# ========================================
+# DOCUMENTACIÓN Y DESARROLLO
+# ========================================
+README.md
+CLAUDE.md
+DOKPLOY-CONFIG.md
+docs/
+.claude/
+pipeline-state.json
+implementation-log.md
+
+# ========================================
+# IDE Y EDITORES
+# ========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ========================================
+# CONTENIDO LOCAL
+# ========================================
+wp-content/uploads/
+wp-content/database/
+wp-content/backup-db/
+wp-content/backups/
+wp-content/upgrade/
+
+# ========================================
+# LOGS
+# ========================================
+*.log
+npm-debug.log
+yarn-error.log
+
+# ========================================
+# SISTEMA OPERATIVO
+# ========================================
+.DS_Store
+Thumbs.db
+
+# ========================================
+# DOCKER
+# ========================================
+Dockerfile
+.dockerignore
+docker-compose.yml
+docker-compose.*.yml
+
+# ========================================
+# CI/CD
+# ========================================
+.github/
+.gitlab-ci.yml

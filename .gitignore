@@ -1,0 +1,159 @@
+# ========================================
+# WORDPRESS FSE PROJECT - GITIGNORE
+# Para despliegue en GitHub → Dokploy
+# ========================================
+
+# ========================================
+# WORDPRESS CORE - NO COMMITEAR
+# (Se instala en el ambiente de deploy)
+# ========================================
+/wp-admin/
+/wp-includes/
+/wp-activate.php
+/wp-blog-header.php
+/wp-comments-post.php
+/wp-cron.php
+/wp-links-opml.php
+/wp-load.php
+/wp-login.php
+/wp-mail.php
+/wp-settings.php
+/wp-signup.php
+/wp-trackback.php
+/xmlrpc.php
+/index.php
+/license.txt
+/readme.html
+/wp-config-sample.php
+
+# ========================================
+# CONFIGURACIÓN SENSIBLE - NUNCA COMMITEAR
+# Gestionar vía variables de entorno en Dokploy
+# ========================================
+# wp-config.php - NOTA: Se commitea (es dinámico, lee de variables de entorno)
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+*.crt
+*.cer
+.htpasswd
+
+# ========================================
+# CONTENIDO DE USUARIOS Y BASE DE DATOS
+# NO COMMITEAR (se gestiona por ambiente)
+# ========================================
+/wp-content/uploads/
+/wp-content/database/
+/wp-content/upgrade/
+/wp-content/backup-db/
+/wp-content/backups/
+
+# ========================================
+# TEMAS Y PLUGINS PREDETERMINADOS
+# (Se incluyen con WordPress Core)
+# ========================================
+/wp-content/themes/twentytwenty/
+/wp-content/themes/twentytwentyone/
+/wp-content/themes/twentytwentytwo/
+/wp-content/themes/twentytwentythree/
+/wp-content/themes/twentytwentyfour/
+/wp-content/themes/twentytwentyfive/
+/wp-content/plugins/akismet/
+/wp-content/plugins/hello.php
+
+# ========================================
+# MU-PLUGINS AUTOGENERADOS
+# (Se regeneran en el ambiente)
+# ========================================
+/wp-content/mu-plugins/sqlite-database-integration/
+
+# ========================================
+# TRADUCCIONES PREDETERMINADAS
+# ========================================
+/wp-content/languages/
+
+# ========================================
+# DEPENDENCIAS NODE.JS
+# (Regenerar en deploy: npm install)
+# ========================================
+node_modules/
+npm-debug.log
+yarn-error.log
+yarn-debug.log
+.pnp
+.pnp.js
+*.tgz
+
+# Específico para tema custom
+/wp-content/themes/fse-theme/node_modules/
+
+# ========================================
+# ARCHIVOS COMPILADOS/BUILD
+# (Regenerar en deploy: npm run build)
+# ========================================
+/wp-content/themes/fse-theme/build/
+*.css.map
+*.js.map
+
+# ========================================
+# DEPENDENCIAS PHP
+# (Si usas Composer en el futuro)
+# ========================================
+/vendor/
+composer.lock
+
+# ========================================
+# IDE Y EDITORES - CONFIGURACIÓN LOCAL
+# ========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-project
+*.sublime-workspace
+.eslintcache
+.stylelintcache
+.prettier-cache
+
+# ========================================
+# SISTEMA OPERATIVO
+# ========================================
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ========================================
+# LOGS Y TEMPORALES
+# ========================================
+*.log
+error.log
+debug.log
+.cache/
+.tmp/
+tmp/
+temp/
+
+# ========================================
+# ARCHIVOS DEL PROYECTO A INCLUIR
+# (Descomenta si quieres excluirlos)
+# ========================================
+# .claude/
+# pipeline-state.json
+# implementation-log.md
+
+# ========================================
+# IMPORTANTE: LO QUE SÍ SE COMMITEA
+# ========================================
+# ✓ wp-content/themes/fse-theme/ (excepto node_modules y build)
+# ✓ docs/
+# ✓ CLAUDE.md
+# ✓ pipeline-state.json
+# ✓ implementation-log.md
+# ✓ package.json y package-lock.json del tema
+# ✓ .gitignore (este archivo)

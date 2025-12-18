@@ -1,0 +1,15 @@
+{
+  "project": "wordpress-fse-theme",
+  "phase": "implementation",
+  "steps": {
+    "specifications": "done",
+    "architecture": "done",
+    "constraints": "done",
+    "theme_bootstrap": "done",
+    "header": "done",
+    "implementation": "allowed"
+  },
+  "rules": {
+    "allow_implementation": true
+  }
+}

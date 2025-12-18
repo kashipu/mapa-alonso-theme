@@ -1,0 +1,16 @@
+{
+  "name": "fse-theme",
+  "version": "1.0.0",
+  "description": "WordPress FSE Block Theme with Tailwind CSS",
+  "scripts": {
+    "dev": "tailwindcss -i ./assets/css/main.css -o ./build/style.css --watch",
+    "build": "tailwindcss -i ./assets/css/main.css -o ./build/style.css --minify",
+    "build:editor": "tailwindcss -i ./assets/css/editor.css -o ./build/editor-style.css --minify"
+  },
+  "keywords": ["wordpress", "fse", "tailwind"],
+  "author": "FSE Development Team",
+  "license": "GPL-2.0-or-later",
+  "devDependencies": {
+    "tailwindcss": "^3.4.0"
+  }
+}

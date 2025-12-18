@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Editor-specific styles */
+@layer base {
+  .editor-styles-wrapper {
+    @apply font-sans;
+  }
+}
